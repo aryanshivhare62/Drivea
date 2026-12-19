@@ -34,12 +34,11 @@ app.use((err, _req, res, _next)=>{
     res.status(err.status || 500).json({error: err.message || "Something went wrong!" })
 })
 
-const port = process.env.PORT || 3000;
 
 // Initialize DB connection then start server
 initDB().then(()=>{
     app.listen(port, ()=>{
-    console.log(`Server running at http://localhost:${port}`)
+    console.log(`Server running`)
     })
 })
 
