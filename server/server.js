@@ -37,7 +37,7 @@ app.use((err, _req, res, _next)=>{
 
 // Initialize DB connection then start server
 initDB().then(()=>{
-    app.listen(port, ()=>{
+    app.listen(3000, ()=>{
     console.log(`Server running`)
     })
 })
